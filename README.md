@@ -2,4 +2,4 @@
 
 Attendance tracking app (JavaScript).
 
-<!-- daily-log: 2026-12-14 -->
+<!-- daily-log: 2026-12-18 -->
